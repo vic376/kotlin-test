@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_escuro_principal">#1A365D</color>
+    <color name="azul_escuro_variante">#2A4365</color>
+    <color name="azul_claro_destaque">#3182CE</color>
+    <color name="cinza_fundo">#F7FAFC</color>
+    <color name="cinza_borda">#E2E8F0</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="texto_escuro">#2D3748</color>
+</resources>
